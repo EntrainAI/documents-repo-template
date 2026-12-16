@@ -10,14 +10,14 @@ branch, so agents and people read and write the same files.
 ```text
 README.md                             this file; agents read it first
 <topic>.md, <topic>/…                 documents about the whole organization
-projects/<key>/…                      documents about one project
+teams/<key>/…                         documents about one team
 artifacts/<session id>/<slug>.<ext>   stored artifacts, written only by store_artifact
 ```
 
 - `<topic>.md` and `<topic>/…` at the root: documents about the whole
   organization. Name a document for its subject, not for who wrote it or when.
-- `projects/<key>/…`: documents about one project, keyed as in Entrain and in
-  the organization repository's `projects/<key>/`.
+- `teams/<key>/…`: documents about one team, keyed by the team's key in Entrain
+  (`NT` in `NT-142`).
 - `artifacts/<session id>/<slug>.<ext>`: self-contained deliverables such as
   HTML previews and reports. Agents write them only with `store_artifact`,
   which records them so the session's transcript and Artifacts tab link to
